@@ -1,0 +1,24 @@
+
+{
+  "name": "RISK ENGINE Dashboard",
+  "short_name": "RISK ENGINE",
+  "description": "Plataforma de Exposição Legal e Conformidade em Segurança do Trabalho",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3239/3239147.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3239/3239147.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
